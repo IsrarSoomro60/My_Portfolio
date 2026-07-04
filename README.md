@@ -6,7 +6,7 @@ A personal portfolio website showcasing my projects, skills, and experience as a
 
 ## 👋 About Me
 
-I'm a 7th-semester **BS Software Engineering** student at **Sindh Madressatul Islam University (SMIU), Karachi** (Batch 2023–2027), passionate about web development, backend engineering, and AI/ML. I've completed a React.js internship at **Innovelous Technology**, where I helped build **UniConnect**, a university social networking web app.
+I'm a Final Year **BS Software Engineering** student at **Sindh Madressatul Islam University (SMIU), Karachi** (Batch 2023–2027), passionate about web development, backend engineering, and AI/ML. I've completed a React.js internship at **Innovelous Technology**, where I helped build **UniConnect**, a university social networking web app.
 
 ## 🛠️ Tech Stack
 
