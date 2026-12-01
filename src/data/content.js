@@ -10,8 +10,8 @@ export const profile = {
   roles: ['Backend AI Engineer', 'Python Developer', 'Software Engineering Student'],
   location: 'Karachi, Pakistan',
   email: 'israr.ahmed.se27@gmail.com',
-  resume: '/resume.pdf',
-  photo: { small: '/israr-480.webp', large: '/israr-800.webp' },
+  resume: './resume.pdf',
+  photo: { small: './israr-480.webp', large: './israr-800.webp' },
   socials: {
     github: 'https://github.com/IsrarSoomro60',
     linkedin: 'https://linkedin.com/in/israrahmedsoomro',
