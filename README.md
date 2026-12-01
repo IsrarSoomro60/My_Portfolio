@@ -1,59 +1,60 @@
-# 🚀 Israr Ahmed — Personal Portfolio
+# Israr Ahmed — Portfolio
 
-A personal portfolio website showcasing my projects, skills, and experience as a Software Engineering student and web developer.
+Personal portfolio of **Israr Ahmed**, Backend AI Engineer & Python Developer based in Karachi, Pakistan.
 
-🔗 **Live Site:** [israr151.netlify.app](https://israr151.netlify.app)
+🔗 **Live:** [israr151.netlify.app](https://israr151.netlify.app)
 
-## 👋 About Me
+## Stack
 
-I'm a Final Year **BS Software Engineering** student at **Sindh Madressatul Islam University (SMIU), Karachi** (Batch 2023–2027), passionate about web development, backend engineering, and AI/ML. I've completed a React.js internship at **Innovelous Technology**, where I helped build **UniConnect**, a university social networking web app.
+- **React 19** + **Vite 7**
+- **Tailwind CSS v4** (design tokens in `src/index.css`)
+- **Motion** for scroll reveals and micro-interactions (respects `prefers-reduced-motion`)
+- **lucide-react** icons
+- **Netlify Forms** for the contact form
 
-## 🛠️ Tech Stack
-
-**Built with:** HTML5, CSS3, JavaScript (Vanilla)
-**Tools:** Git, GitHub, VS Code
-
-## 📁 Featured Projects
-
-| Project | Description | Tech Used |
-|---|---|---|
-| **UniConnect** | University social networking web application built during internship | React.js |
-| **CampusGrid** | Multi-role student management system (Admin, Faculty, Student portals) | Flask, HTML, Tailwind CSS, JavaScript |
-| **Divvy** | Desktop expense manager app with local persistence | React, Context API, useReducer, localStorage |
-| **Split-the-Bill** | Fair settlement calculator using a greedy debt-simplification algorithm | FastAPI, SQLAlchemy |
-| **DevConnect** | Front-end assessment project with a dark tech theme | Vite, React Router, Tailwind CSS |
-
-## ✨ Features of This Portfolio
-
-- Responsive design across desktop and mobile (pure CSS, no frameworks)
-- Project showcase with live demo/GitHub links
-- Skills and tech stack overview
-- Downloadable resume
-- Contact section for reaching out
-- Smooth scrolling and interactive UI built with vanilla JavaScript
-
-## 📦 Getting Started (Local Setup)
+## Getting started
 
 ```bash
-# Clone the repository
-git clone https://github.com/israrsoomro60/portfolio.git
-
-# Navigate into the project
-cd portfolio
-
-# Open directly in your browser
-# (just double-click index.html, or use a live server)
+git clone https://github.com/IsrarSoomro60/My_Portfolio.git
+cd My_Portfolio
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # production build in dist/
 ```
 
-> 💡 Tip: Use the **Live Server** extension in VS Code for auto-reload while editing.
+Requires Node.js 20.19+.
 
-## 📬 Contact
+## Editing content
 
-- 📧 Email: israr.ahmed.se27@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/israrahmedsoomro](https://linkedin.com/in/israrahmedsoomro)
-- 💻 GitHub: [github.com/israrsoomro60](https://github.com/israrsoomro60)
-- 📱 Phone: +92 311 3466774
+All text, links, projects, experience and certificates are in **[`src/data/content.js`](src/data/content.js)** — edit that file; no component changes needed.
 
-## ⭐ Show Some Love
+- Add a certificate link: set `url` on an item in `certifications`.
+- Add a project repo/demo: set `repo` / `demo` (use `null` to hide).
+- Replace the photo: overwrite `public/israr-480.webp` and `public/israr-800.webp`.
+- Replace the résumé: overwrite `public/resume.pdf`.
 
-If you like this portfolio, consider giving the repo a ⭐ on GitHub!
+## Project structure
+
+```
+public/            static assets (photo, résumé, favicon, OG image)
+src/
+  components/      page sections (Hero, Projects, Contact, …)
+    ui/            shared primitives (Reveal, SectionHeader, BrandIcons)
+  data/content.js  all portfolio content
+  hooks/           useActiveSection (scroll-spy)
+  index.css        Tailwind theme + design system
+legacy/            previous vanilla HTML version (not deployed)
+netlify.toml       build settings
+```
+
+## Deployment (Netlify)
+
+`netlify.toml` configures everything: build command `npm run build`, publish directory `dist`.
+Link the GitHub repo in Netlify (**Site configuration → Build & deploy → Link repository**) to deploy automatically on every push to `main`.
+Contact-form submissions appear under **Forms** in the Netlify dashboard — enable email notifications there.
+
+## Contact
+
+- Email: israr.ahmed.se27@gmail.com
+- LinkedIn: [linkedin.com/in/israrahmedsoomro](https://linkedin.com/in/israrahmedsoomro)
+- GitHub: [github.com/IsrarSoomro60](https://github.com/IsrarSoomro60)
