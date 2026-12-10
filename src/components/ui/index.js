@@ -1,3 +1,4 @@
+export { default as AgentHubWidget } from './AgentHubWidget'
 export { GitHubIcon, LinkedInIcon } from './BrandIcons'
 export { default as ProjectVisual } from './ProjectVisual'
 export { default as Reveal } from './Reveal'

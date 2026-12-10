@@ -1,18 +1,6 @@
 import { MotionConfig } from 'motion/react'
 import { Footer, Navbar } from '@/components/layout'
-import { useEffect } from "react";
-
-export function AgentHubWidget() {
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://agenthub-gszn.onrender.com/widget.js";
-    script.dataset.agent = "agt_O0Jomxu8gmvfcnPl7QYaKQGx";
-    script.async = true;
-    document.body.appendChild(script);
-    return () => { script.remove(); };
-  }, []);
-  return null;
-}
+import { AgentHubWidget } from '@/components/ui'
 import {
   About,
   Achievements,
@@ -48,6 +36,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <AgentHubWidget />
       </div>
     </MotionConfig>
   )
