@@ -11,7 +11,7 @@ export const profile = {
   location: 'Karachi, Pakistan',
   email: 'israr.ahmed.se27@gmail.com',
   resume: './resume.pdf',
-  photo: { small: './israr-480.webp', large: './israr-800.webp' },
+  photo: { small: './images/israr-480.webp', large: './images/israr-800.webp' },
   socials: {
     github: 'https://github.com/IsrarSoomro60',
     linkedin: 'https://linkedin.com/in/israrahmedsoomro',

@@ -1,7 +1,6 @@
 import { Download } from 'lucide-react'
-import { about, profile } from '../data/content'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { about, profile } from '@/data/content'
+import { Reveal, SectionHeader } from '@/components/ui'
 
 export default function About() {
   return (

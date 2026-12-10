@@ -1,9 +1,6 @@
 import { ArrowUpRight, Lock, Trophy } from 'lucide-react'
-import { projects } from '../data/content'
-import { GitHubIcon } from './ui/BrandIcons'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
-import ProjectVisual from './ProjectVisual'
+import { projects } from '@/data/content'
+import { GitHubIcon, ProjectVisual, Reveal, SectionHeader } from '@/components/ui'
 
 function ProjectLinks({ project }) {
   return (

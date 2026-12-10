@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
-import { navLinks, profile } from '../data/content'
-import useActiveSection from '../hooks/useActiveSection'
+import { navLinks, profile } from '@/data/content'
+import useActiveSection from '@/hooks/useActiveSection'
 
 const sectionIds = navLinks.map((l) => l.id)
 

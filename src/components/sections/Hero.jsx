@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useMotionTemplate, useMotionValue, useSpring } from 'motion/react'
 import { ArrowDown, ArrowRight, MapPin } from 'lucide-react'
-import { profile } from '../data/content'
-import { GitHubIcon, LinkedInIcon } from './ui/BrandIcons'
-import TerminalCard from './TerminalCard'
+import { profile } from '@/data/content'
+import { GitHubIcon, LinkedInIcon, TerminalCard } from '@/components/ui'
 
 const ease = [0.16, 1, 0.3, 1]
 const fadeUp = (delay) => ({

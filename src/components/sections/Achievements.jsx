@@ -1,7 +1,6 @@
 import { ArrowUpRight, Award, Trophy } from 'lucide-react'
-import { certifications, highlightAchievement } from '../data/content'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { certifications, highlightAchievement } from '@/data/content'
+import { Reveal, SectionHeader } from '@/components/ui'
 
 function CertCard({ cert, delay }) {
   const Tag = cert.url ? 'a' : 'div'

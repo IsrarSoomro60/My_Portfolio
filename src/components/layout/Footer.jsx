@@ -1,6 +1,6 @@
 import { ArrowUp } from 'lucide-react'
-import { profile } from '../data/content'
-import { GitHubIcon, LinkedInIcon } from './ui/BrandIcons'
+import { profile } from '@/data/content'
+import { GitHubIcon, LinkedInIcon } from '@/components/ui'
 
 export default function Footer() {
   const year = new Date().getFullYear()

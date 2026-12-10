@@ -1,6 +1,5 @@
-import { experience } from '../data/content'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { experience } from '@/data/content'
+import { Reveal, SectionHeader } from '@/components/ui'
 
 export default function Experience() {
   return (

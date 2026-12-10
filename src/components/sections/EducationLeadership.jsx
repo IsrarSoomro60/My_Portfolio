@@ -1,7 +1,6 @@
 import { GraduationCap, Users } from 'lucide-react'
-import { education, leadership } from '../data/content'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { education, leadership } from '@/data/content'
+import { Reveal, SectionHeader } from '@/components/ui'
 
 const DEGREE_START = new Date('2023-09-01')
 const DEGREE_END = new Date('2027-06-30')

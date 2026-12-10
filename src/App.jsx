@@ -1,15 +1,29 @@
 import { MotionConfig } from 'motion/react'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import TechMarquee from './components/TechMarquee'
-import About from './components/About'
-import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Experience from './components/Experience'
-import Achievements from './components/Achievements'
-import EducationLeadership from './components/EducationLeadership'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
+import { Footer, Navbar } from '@/components/layout'
+import { useEffect } from "react";
+
+export function AgentHubWidget() {
+  useEffect(() => {
+    const script = document.createElement("script");
+    script.src = "https://agenthub-gszn.onrender.com/widget.js";
+    script.dataset.agent = "agt_O0Jomxu8gmvfcnPl7QYaKQGx";
+    script.async = true;
+    document.body.appendChild(script);
+    return () => { script.remove(); };
+  }, []);
+  return null;
+}
+import {
+  About,
+  Achievements,
+  Contact,
+  EducationLeadership,
+  Experience,
+  Hero,
+  Projects,
+  Skills,
+  TechMarquee,
+} from '@/components/sections'
 
 export default function App() {
   return (

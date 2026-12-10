@@ -1,4 +1,4 @@
-import { marqueeItems } from '../data/content'
+import { marqueeItems } from '@/data/content'
 
 /** Slow, edge-faded tech ticker between the hero and About. */
 export default function TechMarquee() {

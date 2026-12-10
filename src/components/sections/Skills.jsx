@@ -1,7 +1,6 @@
 import { BrainCircuit, LayoutTemplate, Server, Wrench } from 'lucide-react'
-import { skillGroups } from '../data/content'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { skillGroups } from '@/data/content'
+import { Reveal, SectionHeader } from '@/components/ui'
 
 const icons = { server: Server, brain: BrainCircuit, layout: LayoutTemplate, wrench: Wrench }
 

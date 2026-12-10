@@ -1,9 +1,7 @@
 import { useState } from 'react'
 import { ArrowUpRight, Check, Copy, Loader2, Mail, Send } from 'lucide-react'
-import { profile } from '../data/content'
-import { GitHubIcon, LinkedInIcon } from './ui/BrandIcons'
-import Reveal from './ui/Reveal'
-import SectionHeader from './ui/SectionHeader'
+import { profile } from '@/data/content'
+import { GitHubIcon, LinkedInIcon, Reveal, SectionHeader } from '@/components/ui'
 
 const encode = (data) =>
   Object.keys(data)
